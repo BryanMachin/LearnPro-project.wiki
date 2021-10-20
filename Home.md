@@ -2,7 +2,7 @@
 
 Integrantes:
 * Bryan Machín García
-* José Alejando Solís Fernández
+* José Alejandro Solís Fernández
 * Adrianna Alvarez Lorenzo
 
 Se quiere simular un proceso de aprendizaje en el cual se tengan varios elementos que deben ser aprendidos. Los elementos a aprender pueden tener dependencias, por ejemplo: no se puede aprender recursividad sin saber condicionales. En general se puede decir que cada elemento tiene un conjunto dependencias (que puede ser vacío).
